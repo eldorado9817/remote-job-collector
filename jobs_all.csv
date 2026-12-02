@@ -1,6 +1,26 @@
 ﻿platform,company,title,country,published_date_pt,job_url
+Ashby,terac,Board-Certified Dermatologists: Clinical Case Review for AI Evaluation,US,2026-12-02,https://jobs.ashbyhq.com/terac/d1a0a30f-1ae6-4c7d-8702-5666c2e96183
+Ashby,headway,"Staff Product Manager, AI Platform",US,2026-12-02,https://jobs.ashbyhq.com/headway/c5f68842-aa42-40be-b99c-0f6936a66f3a
+Ashby,terac,Business Professionals: Presentation Slide Deck Evaluation for AI Training,US,2026-12-02,https://jobs.ashbyhq.com/terac/f67d2c61-8510-449d-8f94-45ff76d03433
+Ashby,terac,Software Engineers & Data Scientists: AI Slide Deck Evaluation,US,2026-12-02,https://jobs.ashbyhq.com/terac/c6c49c26-5229-4bd4-900c-cae1660caf48
+Lever,bounteous,AEM Front End Architect,US,2026-12-02,https://jobs.lever.co/bounteous/4ea9e323-e08e-4442-8ab5-0f8fe3583972
+SmartRecruiters,IFS,Lead Software Engineer – Industrial Sustainability Reporting Platform,UK,2026-12-02,https://jobs.smartrecruiters.com/IFS1/744000164859316
+SmartRecruiters,CapTech Consulting,Contract Technical Lead,US,2026-12-02,https://jobs.smartrecruiters.com/CapTechConsulting/744000164858879
+Recruitee,EWOR GmbH,Agentic AI Co-Founder / CCO (100 % remote) (m/f/d),US,2026-12-02,https://ewor.com/o/agentic-ai-co-founder-cco-100-remote-mfd-104
+SmartRecruiters,IFS,Lead Software Engineer - Agentic Industrial Emissions Platform (React),UK,2026-12-02,https://jobs.smartrecruiters.com/IFS1/744000164852479
+Ashby,horizon3ai,Backend Engineer,US,2026-12-02,https://jobs.ashbyhq.com/horizon3ai/1ef345da-358f-44fd-af01-88ef76a4e6da
+Recruitee,nucsai,"Physician Reader (Part-Time, Remote): FDA Validation Study of AI Software for PSMA PET/CT",US,2026-12-02,https://nucsai.recruitee.com/o/physician-reader-part-time-remote-fda-validation-study-of-ai-software-for-psma-petct
+Breezy HR,ontrac-solutions-llc,Senior Storage Infrastructure Engineer,US,2026-12-02,https://ontrac-solutions-llc.breezy.hr/p/654ec1eac3b5-senior-storage-infrastructure-engineer
+Recruitee,EWOR GmbH,Applied AI Co-Founder / Head of Product (100 % remote) (m/f/d),US,2026-12-02,https://ewor.com/o/applied-ai-co-founder-head-of-product-100-remote-mfd-13
+Lever,prima,Software Engineer,UK,2026-12-02,https://jobs.eu.lever.co/prima/6844df06-3745-412e-a71d-da999a4ea927
+Breezy HR,ontrac-solutions-llc,Senior Full Stack Software Engineer – Java & GCP,US,2026-12-02,https://ontrac-solutions-llc.breezy.hr/p/9971ca8c0a35-senior-full-stack-software-engineer-java-gcp
+Breezy HR,zact-inc,Cloud DevOps & SRE Engineer,US,2026-12-02,https://zact-inc.breezy.hr/p/14b955848be1-cloud-devops-sre-engineer
+Lever,jobgether,"Creative Professional, AI Expert",US,2026-12-02,https://jobs.lever.co/jobgether/c46006fb-adfa-41c6-b64f-96df6e85d878
+Lever,jobgether,Lead Data Scientist,US,2026-12-02,https://jobs.lever.co/jobgether/524b150a-c432-42af-84d4-8f84a949563f
+SmartRecruiters,AbbVie,Agentic AI Security Engineer,US,2026-12-02,https://jobs.smartrecruiters.com/AbbVie/3743990017184200
 Ashby,revenuecat,Site Reliability Engineer - SWE,UK,2026-12-02,https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6
 Lever,jobgether,Senior Data Engineer,US,2026-12-02,https://jobs.lever.co/jobgether/6ca358a1-8286-41ec-ab04-814fb192659b
+Greenhouse,zocdoc,Staff Site Reliability Engineer,US,2026-12-02,https://job-boards.greenhouse.io/zocdoc/jobs/8397026
 Lever,jobgether,Front-End Developer – Microsoft Power Platform,US,2026-12-02,https://jobs.lever.co/jobgether/84e637b5-f670-4cb9-84de-8e79e0ce97d8
 Lever,jobgether,Information Security Engineer Remote (San Francisco Bay Area),US,2026-12-02,https://jobs.lever.co/jobgether/76193080-f215-4c4e-9879-f8e2579095ee
 Lever,jobgether,Senior Full-Stack Software Developer,US,2026-12-02,https://jobs.lever.co/jobgether/387da0d2-a416-4883-a8f0-10a0ee41b17d
@@ -9,20 +29,28 @@ Lever,jobgether,OpenShift Platform Engineer,US,2026-12-02,https://jobs.lever.co/
 Lever,jobgether,"Staff Regulatory Operations, Submissions Technical Lead",US,2026-12-02,https://jobs.lever.co/jobgether/0d4ed00e-27ef-4dfd-809e-6c047f4afe06
 Ashby,tem,Technical Lead,UK,2026-12-02,https://jobs.ashbyhq.com/tem/dab2956e-3f1a-4d7c-9ac3-8953c07660ea
 Lever,jobgether,Staff Software Engineer in Test,US,2026-12-02,https://jobs.lever.co/jobgether/0a4f8357-2270-4516-a4d4-2810bbc3ab7f
+Greenhouse,renaissancelearning-nam,"Senior Software Engineer, PIE & Content Platform",US,2026-12-02,https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5479671008
 Ashby,sevenai,AI Sales Engineer - SoCal,US,2026-12-02,https://jobs.ashbyhq.com/sevenai/4ad72384-0591-4f50-9f23-cc7c0ca39b4b
 Lever,jobgether,"Manager of Applied AI, Solutions Support Engineering",US,2026-12-02,https://jobs.lever.co/jobgether/91d30093-6982-44c3-bc1a-fab1ddf28919
+Greenhouse,edmentum,Senior Information Security Engineer,US,2026-12-02,https://job-boards.greenhouse.io/edmentum/jobs/6277481004
 Lever,jobgether,"Full Stack Engineer, Data Platform",US,2026-12-02,https://jobs.lever.co/jobgether/bc3ccc67-5ba8-4ebb-8ee6-daab5c28cedc
 Lever,jobgether,Staff Security Engineer (Security & IT Lead),US,2026-12-02,https://jobs.lever.co/jobgether/75139bbb-b0af-47ad-941f-14037dcd68c6
+Greenhouse,renaissancelearning-nam,Software Engineer III,US,2026-12-02,https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5496569008
 Lever,jobgether,Senior Director Software Engineering,US,2026-12-02,https://jobs.lever.co/jobgether/1800f4b3-7e58-443a-8a10-5dca511b7f37
 Ashby,solvd,"Senior Account Executive, Agentic AI - New Business",US,2026-12-02,https://jobs.ashbyhq.com/Solvd/9b4f2ed1-1657-4d04-b156-b1049c588212
 Lever,jobgether,IVR Product Owner with Conversational AI,US,2026-12-02,https://jobs.lever.co/jobgether/e05c65ee-39ce-4e73-a92c-b874a39251c0
+Greenhouse,datagrail,Senior Software Engineer,US,2026-12-02,https://job-boards.greenhouse.io/datagrail/jobs/8220120003
+Greenhouse,mozilla,Principal Security Architect,UK,2026-12-02,https://job-boards.greenhouse.io/mozilla/jobs/8436143
+Greenhouse,latitude,Senior Engineering Manager - Scalable Machine Learning,US,2026-12-02,https://job-boards.greenhouse.io/latitude/jobs/8438323
 Lever,jobgether,Senior Infrastructure Engineer,US,2026-12-02,https://jobs.lever.co/jobgether/6960e0fe-4a77-4a4d-9cb1-a8e362db9734
 Lever,jobgether,Senior Infrastructure Engineer,UK,2026-12-02,https://jobs.lever.co/jobgether/35a42eb8-11a9-416d-8a22-ae9b1d1dcbfb
 SmartRecruiters,PSI CRO,Software Developer in Test,UK,2026-12-02,https://jobs.smartrecruiters.com/PSICRO/744000164776151
+Greenhouse,toast,"Software Engineering Manager II, Retail",US,2026-12-02,https://careers.toasttab.com/jobs?gh_jid=8403418
 SmartRecruiters,"Lifted, an Upwork Company™",AI Creative Intelligence Analysts - Northern Europe,UK,2026-12-02,https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017178876
 Lever,jobgether,Director of Data and AI Engineering,US,2026-12-02,https://jobs.lever.co/jobgether/c1a5ab05-72a9-40a6-bc60-5c965a6bf9c4
 Lever,jobgether,Java Developer,US,2026-12-02,https://jobs.lever.co/jobgether/9e4ec84f-bbd7-4a65-8d60-8ccefa3587ac
 Lever,jobgether,Principal AI Engineer - Aerospace & Defense,US,2026-12-02,https://jobs.lever.co/jobgether/232ba6aa-b832-492a-a844-453d4eb0a255
+Greenhouse,gruve,AI Vibe Coder,US,2026-12-02,https://gruve.ai/careers/?gh_jid=5496454008
 SmartRecruiters,IFS,Lead Software Engineer - Integration,UK,2026-12-02,https://jobs.smartrecruiters.com/IFS1/744000164761309
 Lever,jobgether,Senior DevOps Engineer Remote (San Francisco Bay Area),US,2026-12-02,https://jobs.lever.co/jobgether/5ad5a10e-9589-4e8e-a02a-d98b8c1dba7e
 Lever,jobgether,Senior DevOps Engineer  Remote (New York),US,2026-12-02,https://jobs.lever.co/jobgether/0412667b-214a-4574-84bf-03590b806743
@@ -54,8 +82,9 @@ Ashby,bjakcareer,"Product Owner, Technical - AI Investing",US,2026-12-02,https:/
 Ashby,bjakcareer,"Product Owner, Technical - AI Stockbroking",US,2026-12-02,https://jobs.ashbyhq.com/bjakcareer/f479c65b-d0e9-440c-b9dc-2e74e4f81814
 Greenhouse,grafanalabs,Senior Software Engineer - Databases SRE | UK | Remote,UK,2026-12-02,https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004
 Workday,acronis,Senior Cloud Platform Engineer,US,2026-12-02,https://acronis.wd502.myworkdayjobs.com/acronis_careers/job/Florida-USA---Remote/Senior-Cloud-Platform-Engineer_R-101419
-Workday,gartner,Sr Director Analyst – AI in HR Strategy and Transformation (REMOTE UK),UK,2026-12-02,https://gartner.wd5.myworkdayjobs.com/ext/job/Remote---United-Kingdom/Sr-Director-Analyst---AI-in-HR-Strategy-and-Transformation--REMOTE-UK-_116261
+Workday,fullsteam,Senior AI Engineer,US,2026-12-02,https://fullsteam.wd1.myworkdayjobs.com/external/job/Remote---US/Senior-AI-Engineer_JR102371
 Workday,eml,MLOps Engineer,UK,2026-12-02,https://eml.wd105.myworkdayjobs.com/eml/job/Sydney-New-South-Wales/MLOps-Engineer_JR6455
+Workday,gartner,Sr Director Analyst – AI in HR Strategy and Transformation (REMOTE UK),UK,2026-12-02,https://gartner.wd5.myworkdayjobs.com/ext/job/Remote---United-Kingdom/Sr-Director-Analyst---AI-in-HR-Strategy-and-Transformation--REMOTE-UK-_116261
 Lever,everbridge,People & Culture Systems Architect,US,2026-12-01,https://jobs.lever.co/everbridge/4f4a0272-b61a-4179-914d-b14e5ccedeaa
 Ashby,m-kopa,Senior Backend Engineer II (.NET),UK,2026-12-01,https://jobs.ashbyhq.com/M-KOPA/5d26fe11-9041-4a0c-8efc-261fddb7818b
 Ashby,m-kopa,Senior Backend Engineer III (.NET),UK,2026-12-01,https://jobs.ashbyhq.com/M-KOPA/1fba00e8-12b8-4e15-a840-c9f596263eb3
@@ -818,7 +847,6 @@ Breezy HR,concurrent-technologies-corporation,Remote Sensing Data Scientist,US,2
 Ashby,virtahealth,"Senior Manager, Applied AI & Machine Learning",US,2026-11-20,https://jobs.ashbyhq.com/virtahealth/4c0afc79-889c-4dde-82e3-a7d238582017
 Greenhouse,affirm,"Software Engineer I, Backend (Streaming Infra)",US,2026-11-20,https://job-boards.greenhouse.io/affirm/jobs/8201469003
 Greenhouse,planetlabs,Senior Security Engineer,US,2026-11-20,https://job-boards.greenhouse.io/planetlabs/jobs/8350905
-Breezy HR,zact-inc,Cloud DevOps & SRE Engineer,US,2026-11-20,https://zact-inc.breezy.hr/p/14b955848be1-cloud-devops-sre-engineer
 Greenhouse,stitchfix,Data Scientist,US,2026-11-20,https://www.stitchfix.com/careers/jobs?gh_jid=8406513&gh_jid=8406513
 Breezy HR,zact-inc,Software Development Engineer in Test (SDET) – US Recent Grad (Remote),US,2026-11-20,https://zact-inc.breezy.hr/p/ad4e8b4a2a69-software-development-engineer-in-test-sdet-us-recent-grad-remote
 Ashby,meridianlink,"Director, Software Engineering - Consumer Portal",US,2026-11-20,https://jobs.ashbyhq.com/meridianlink/b81d3423-bb51-4e88-99ec-18fab781c8c1
