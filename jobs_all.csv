@@ -1,4 +1,19 @@
 ﻿platform,company,title,country,published_date_pt,job_url
+Lever,jobgether,"Accounting Manager, Automation (AI First)",US,2026-12-09,https://jobs.lever.co/jobgether/86c94f06-1af3-4ba8-8ed3-8f70a88f0eae
+Ashby,pleo,Backend Engineer - Decision Intelligence,UK,2026-12-09,https://jobs.ashbyhq.com/pleo/4c8a153f-9d18-4399-9469-24a4adf84e20
+Lever,jobgether,"Senior Product Manager, AI Expert",US,2026-12-09,https://jobs.lever.co/jobgether/1c5c7c7b-d619-449b-b62c-3c555c6ad82e
+Ashby,bjakcareer,Engineering Lead,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/0c374256-370b-44e2-9ec2-92ea4d096689
+Ashby,bjakcareer,Lead Software Engineer,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/ff565823-b101-4f26-ba37-4c4be140d096
+Ashby,bjakcareer,Lead Engineer - AI Payments App,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/12046b40-d664-4adb-8305-de951d592db3
+Ashby,bjakcareer,Lead Engineer - AI-Native Email App,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/253389a7-236b-4f09-b63b-f8377dfa44e9
+Ashby,bjakcareer,Engineering Manager - AI Payments App,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/ec06f70e-f6d4-4430-a4ce-a8d0e8a56f6d
+Ashby,bjakcareer,Principal Software Engineer,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/785b11a6-5859-4432-b4bc-88142e3361c3
+Ashby,bjakcareer,Technical Lead,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/c15eb1eb-ed34-4188-9634-c2c1b5f8aefb
+Ashby,bjakcareer,Staff Software Engineer,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/82847f3f-7167-41cf-bae0-37bf9ab80a42
+Ashby,bjakcareer,Engineering Manager - AI-Native Email App,US,2026-12-09,https://jobs.ashbyhq.com/bjakcareer/f60fb31d-0670-4faf-8d94-a9535a5df5d1
+SmartRecruiters,Mirantis,Senior Software Engineer (Storage) - remote in the US,US,2026-12-09,https://jobs.smartrecruiters.com/Mirantis/744000166373639
+Ashby,owner,"Engineering Manager, Voice AI",US,2026-12-09,https://jobs.ashbyhq.com/owner/5111e550-3249-4505-b545-a6ce47b38133
+Lever,jobgether,Senior Platform and Security Engineer,UK,2026-12-09,https://jobs.lever.co/jobgether/829c718f-812f-4947-9a81-e9bbfcb80fc4
 Ashby,clera,Mid-Level Software Engineer,US,2026-12-09,https://jobs.ashbyhq.com/Clera/2da0c00e-f7f7-47a4-8338-c1363cec2a0a
 Breezy HR,ontrac-solutions-llc,Change Management & Communications Lead – AI Adoption & Ambassador Network,US,2026-12-09,https://ontrac-solutions-llc.breezy.hr/p/bfafe7708425-change-management-communications-lead-ai-adoption-ambassador-network
 Ashby,lyrebird-health,Software Engineer - Test (AI and Automation),UK,2026-12-09,https://jobs.ashbyhq.com/lyrebird-health/8a85c4b8-d611-455a-be33-ee2fa8b37f40
@@ -7,6 +22,7 @@ Breezy HR,kastech-canada-inc,Senior Information Security Engineer,US,2026-12-09,
 Ashby,bestow,Senior Software Engineer II,US,2026-12-09,https://jobs.ashbyhq.com/bestow/5704c7ca-5191-4c9c-a3f8-a65305304690
 Ashby,tapcheck,Senior Site Reliability Engineer,US,2026-12-09,https://jobs.ashbyhq.com/tapcheck/fe94bf62-1845-458e-ba19-d8f55f61617b
 Breezy HR,adnet-accountnet-inc,Data Engineer,US,2026-12-09,https://adnet-accountnet-inc.breezy.hr/p/ea4b774ab5b6-data-engineer
+Greenhouse,6sense,Staff Software Engineer - Data Platform & Entity Resolution,US,2026-12-09,https://boards.greenhouse.io/6sense/jobs/8444302?gh_jid=8444302
 Ashby,rula,Sr. Software Engineer - Patient Experience,US,2026-12-09,https://jobs.ashbyhq.com/rula/846782b9-3eb9-4350-9dcf-d0363dc2cd67
 Ashby,rula,Staff Software Engineer,US,2026-12-09,https://jobs.ashbyhq.com/rula/2e6e17f6-beb1-48ad-903b-27c6c274762a
 Greenhouse,mozilla,Senior Machine Learning Engineer,US,2026-12-09,https://job-boards.greenhouse.io/mozilla/jobs/8462997
@@ -94,13 +110,15 @@ Greenhouse,grafanalabs,AI Staff Application Security Engineer | UK | Remote,UK,2
 Greenhouse,five9,Conversational Designer - AI Services,UK,2026-12-09,https://www.five9.com/about/careers/job-detail?gh_jid=6284956004
 Workday,cars,Principal Security Engineer,US,2026-12-09,https://cars.wd12.myworkdayjobs.com/cars/job/United-States-Remote/Principal-Security-Engineer_JR11417
 Workday,capitalone,"Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",US,2026-12-09,https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Senior-Director--Full-stack-Engineer--Remote-Eligible----Global-Payment-Network_R1007367-1
-Workday,workiva,Lead AI Platform Product Manager,US,2026-12-09,https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835
-Workday,zendesk,Senior Platform Architect,UK,2026-12-09,https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-Sales-Product-Specialist_R34104-1
+Workday,tempus,Software Engineer II,US,2026-12-09,https://tempus.wd5.myworkdayjobs.com/ambry_careers/job/Remote---California/Software-Engineer-II_JR202600801
+Workday,tempus,"Senior Software Engineer (Platform Engineering)-Remote, USA",US,2026-12-09,https://tempus.wd5.myworkdayjobs.com/ambry_careers/job/Remote---California/Senior-Software-Engineer--Platform-Engineering--Remote--USA_JR202601198
 Workday,automationanywhere,AI Solutions Sales Specialist,US,2026-12-09,https://automationanywhere.wd5.myworkdayjobs.com/automationanywherejobs/job/USA---Remote/AI-Solutions-Sales-Specialist_JR1572
-Workday,hpe,Senior PreSales Systems Engineer - Georgia,US,2026-12-09,https://hpe.wd5.myworkdayjobs.com/acjobsite/job/All-Georgia-United-States-of-America/Senior-PreSales-Systems-Engineer---Georgia_1209965-1
 Workday,shi,Sr. Solutions Advisor - Microsoft - Azure Cloud & AI Platforms,US,2026-12-09,https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Sr-Solutions-Advisor---Microsoft_JR4152
 Workday,shi,"Sr. Solutions Advisor - Microsoft - Copilot, AI, Automation",US,2026-12-09,https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Sr-Solutions-Advisor---Microsoft_JR4188
 Workday,spscommerce,Senior Software Engineer,US,2026-12-09,https://spscommerce.wd108.myworkdayjobs.com/sps/job/United-States-Remote/Senior-Software-Engineer_R-001542-1
+Workday,workiva,Lead AI Platform Product Manager,US,2026-12-09,https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835
+Workday,zendesk,Senior Platform Architect,UK,2026-12-09,https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-Sales-Product-Specialist_R34104-1
+Workday,hpe,Senior PreSales Systems Engineer - Georgia,US,2026-12-09,https://hpe.wd5.myworkdayjobs.com/acjobsite/job/All-Georgia-United-States-of-America/Senior-PreSales-Systems-Engineer---Georgia_1209965-1
 Ashby,chambercardio,Cloud Security Engineer,US,2026-12-08,https://jobs.ashbyhq.com/chambercardio/69070b37-8bff-4acd-b31e-aabb16457813
 Lever,deleteme,Senior Software Engineer,US,2026-12-08,https://jobs.lever.co/deleteme/8667ee32-1e6f-48c3-a6d7-59badf83a2bc
 Lever,jobgether,Data Engineer,UK,2026-12-08,https://jobs.lever.co/jobgether/9b0548e6-433d-4526-8a9e-b0a000c96bc6
@@ -1075,7 +1093,6 @@ Ashby,openai,"Head of Applied AI Architects – Commercial Sales (Midmarket, SMB
 Ashby,clera,Founding AI/ML Engineer,US,2026-11-24,https://jobs.ashbyhq.com/Clera/a85e66e9-d00e-48b5-8d14-5968111bc748
 Ashby,helius,"Senior Platform Engineer, Infrastructure",US,2026-11-24,https://jobs.ashbyhq.com/helius/ef6939bf-2f91-44fb-ae32-df9ba9272dc3
 Ashby,helius,"Senior Rust Engineer, Privacy",US,2026-11-24,https://jobs.ashbyhq.com/helius/30a026a0-ec65-401e-b6e9-86356a74d7fe
-Ashby,owner,Engineering Manager - Voice AI,US,2026-11-24,https://jobs.ashbyhq.com/owner/5111e550-3249-4505-b545-a6ce47b38133
 Ashby,kit,"Senior Software Engineer II, Agentic Apps",US,2026-11-24,https://jobs.ashbyhq.com/kit/e4cef437-3275-4bfd-9923-2bf386667fb6
 Ashby,vclusterlabs,Demo Platform Engineer,US,2026-11-24,https://jobs.ashbyhq.com/vClusterLabs/d150af34-b735-4ad0-8bc2-34af0267f4c7
 Ashby,owner,"Senior/Staff Software Engineer, Guest Lifecycle & Loyalty",US,2026-11-24,https://jobs.ashbyhq.com/owner/7d5db775-5063-4098-8474-f185ad9d8a1e
@@ -1116,17 +1133,8 @@ SmartRecruiters,EVB,AI Product Tester (Consumer Safety & Security),US,2026-11-24
 Greenhouse,abnormalsecurity,"Enterprise Platform Engineer, EMEA",UK,2026-11-24,https://abnormal.ai/careers/jobs/8215310003?gh_jid=8215310003
 Ashby,playlab,Staff Applied AI Engineer,US,2026-11-24,https://jobs.ashbyhq.com/Playlab/1f97053e-2a60-44b4-a946-d2d2a9bcd4af
 Ashby,reactivemarkets,AI & Data Engineer,UK,2026-11-24,https://jobs.ashbyhq.com/reactivemarkets/cf98c22a-eae2-4558-a7d4-5779673168db
-Ashby,bjakcareer,Engineering Lead,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/0c374256-370b-44e2-9ec2-92ea4d096689
-Ashby,bjakcareer,Lead Engineer - AI Payments App,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/12046b40-d664-4adb-8305-de951d592db3
-Ashby,bjakcareer,Lead Software Engineer,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/ff565823-b101-4f26-ba37-4c4be140d096
-Ashby,bjakcareer,Engineering Manager - AI Payments App,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/ec06f70e-f6d4-4430-a4ce-a8d0e8a56f6d
-Ashby,bjakcareer,Staff Software Engineer,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/82847f3f-7167-41cf-bae0-37bf9ab80a42
-Ashby,bjakcareer,Principal Software Engineer,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/785b11a6-5859-4432-b4bc-88142e3361c3
 Greenhouse,rackner,AI Engineer — Federal Health IT,US,2026-11-24,https://job-boards.greenhouse.io/rackner/jobs/4758238005
 Greenhouse,fanduel,Senior Staff Security Engineer,US,2026-11-24,https://www.fanduel.careers/open-positions?gh_jid=8413927
-Ashby,bjakcareer,Lead Engineer - AI-Native Email App,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/253389a7-236b-4f09-b63b-f8377dfa44e9
-Ashby,bjakcareer,Engineering Manager - AI-Native Email App,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/f60fb31d-0670-4faf-8d94-a9535a5df5d1
-Ashby,bjakcareer,Technical Lead,US,2026-11-24,https://jobs.ashbyhq.com/bjakcareer/c15eb1eb-ed34-4188-9634-c2c1b5f8aefb
 Greenhouse,gitlab,"Senior Threat Research Engineer, Security Factory: Threat Research",UK,2026-11-24,https://job-boards.greenhouse.io/gitlab/jobs/8937275002
 Workday,stryker,"Staff Systems Engineer, Oracle CPQ (Remote)",US,2026-11-24,https://stryker.wd1.myworkdayjobs.com/strykercareers/job/Flower-Mound-Texas/Staff-Systems-Engineer--Oracle-CPQ--Remote-_R577559
 Workday,velera,.Net Software Engineer III (Full Stack) - REMOTE,US,2026-11-24,https://velera.wd5.myworkdayjobs.com/veleracareers/job/Remote-USA/XMLNAME-Net-Software-Engineer-III--Full-Stack----REMOTE_9860
