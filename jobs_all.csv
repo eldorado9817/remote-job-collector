@@ -1,9 +1,78 @@
 ﻿platform,company,title,country,published_date_pt,job_url
+Ashby,terac,SMB Hiring Managers: Evaluating AI Agents for Junior Roles,US,2026-12-11,https://jobs.ashbyhq.com/terac/ee72dafc-2a6c-44be-a29d-0372d89d6e2d
+Lever,aledade,Senior Security Engineer II - AI,US,2026-12-11,https://jobs.lever.co/aledade/22a2f7ad-3ce5-4141-9d6a-4c21cbca1012
+Ashby,intellistack,AI GTM Operations Specialist,US,2026-12-11,https://jobs.ashbyhq.com/Intellistack/a3389c2d-ddde-43c5-ba32-66dd4c26dcae
+Ashby,runway-ml,"Sr/Staff Product Manager, ML Research",US,2026-12-11,https://jobs.ashbyhq.com/runway-ml/fc409275-6797-4504-9be9-3215276d3645
+Lever,cwsc,SharePoint Administrator / Power Platform Developer,US,2026-12-11,https://jobs.lever.co/cwsc/ad657dbe-e535-4912-9716-29ac76538203
+Ashby,pearlhealth,Senior Software Engineer,US,2026-12-11,https://jobs.ashbyhq.com/pearlhealth/906f934d-ff5c-4b07-aa90-298689c4942f
+Ashby,yobi,Data Engineer - Platform,US,2026-12-11,https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d
+Ashby,yobi,Machine Learning Engineer - Applied / Product (Lead / Staff+),US,2026-12-11,https://jobs.ashbyhq.com/yobi/825ca161-bef4-4c2e-b855-b3f6e7389128
+Ashby,paxos,"Staff Software Engineer, Blockchain",US,2026-12-11,https://jobs.ashbyhq.com/paxos/1e3d91f2-ac26-4377-a2ab-f69acb8fb4a4
+Breezy HR,vetsez,Senior Applied AI Product Engineer (Remote Opportunity),US,2026-12-11,https://vetsez.breezy.hr/p/e82ae025232501-senior-applied-ai-product-engineer-remote-opportunity
+Ashby,unlearn,Senior ML Platform Engineer (Databricks),US,2026-12-11,https://jobs.ashbyhq.com/Unlearn/01a2aba2-1d90-4b49-9681-b36eee69762b
+Ashby,canals,Senior Software Engineer - USA,US,2026-12-11,https://jobs.ashbyhq.com/canals/e6a070be-a0ca-4b8b-85c3-c753b62a458d
+Ashby,base-operations,Machine Learning Engineer,US,2026-12-11,https://jobs.ashbyhq.com/base-operations/db444534-fb38-4130-b64b-1f900d340f45
+Greenhouse,censys,"Senior Detection and Deception Engineer, Applied AI, Intelligence",US,2026-12-11,https://job-boards.greenhouse.io/censys/jobs/8982830002
+Lever,magnetforensics,"Security Engineer, Data Loss Prevention (DLP)",US,2026-12-11,https://jobs.lever.co/magnetforensics/0c1a207d-0705-4278-bd29-f669c407bcac
+Ashby,sentilink,Director of Infrastructure & SRE,US,2026-12-11,https://jobs.ashbyhq.com/sentilink/321c698b-dff4-414c-9c11-3ae6e8cdca56
+Ashby,spear-ai,"Data Engineer, Platform",US,2026-12-11,https://jobs.ashbyhq.com/spear-ai/a1623f72-f162-474e-9eb2-9e7640c5a0ed
+Lever,protective,Associate Data Engineer - Obsidian,US,2026-12-11,https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10
+Ashby,delinea,"Manager, Software Engineering – Workload",US,2026-12-11,https://jobs.ashbyhq.com/delinea/529ae03d-d553-41cf-a993-d5370f515365
+Lever,imo-online,Business Development Director - Healthcare Technology/AI Market,US,2026-12-11,https://jobs.lever.co/imo-online/de27f398-ceca-439f-8946-7de3ffec75ed
+Ashby,grow-therapy,Machine Learning Engineer,US,2026-12-11,https://jobs.ashbyhq.com/grow-therapy/61abd7c2-cd68-41a1-bb91-21d2342b04fe
+Breezy HR,climavision,"Senior Software Engineer (Backend, C#/.NET)",US,2026-12-11,https://climavision.breezy.hr/p/5bf12940b6cc-senior-software-engineer-backend-c-net
+Breezy HR,seeknow,Software Development Engineer in Test,US,2026-12-11,https://seeknow.breezy.hr/p/849648934e19-software-development-engineer-in-test
+SmartRecruiters,Miratech,Principal AI Strategist,US,2026-12-11,https://jobs.smartrecruiters.com/Miratech1/744000166712808
+SmartRecruiters,NBCUniversal,"Senior Staff Security Engineer, AI Software Security Tooling",US,2026-12-11,https://jobs.smartrecruiters.com/NBCUniversal3/744000166711499
+Ashby,temporal,"Senior Software Engineer, AI Foundations - Agent Optimization",US,2026-12-11,https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148
+Breezy HR,swyft-filings,"Associate Product Manager, AI Care",US,2026-12-11,https://swyft-filings.breezy.hr/p/42c90e85d913-associate-product-manager-ai-care
+Ashby,clera,CTO / Technical Lead,US,2026-12-11,https://jobs.ashbyhq.com/Clera/017a7f20-3252-4f70-af78-1e1c4940eeb7
+Ashby,rescale,"Intern - Software Engineer, Agent Platform",US,2026-12-11,https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f
+Greenhouse,life360,"VP, AI Transformation",US,2026-12-11,https://job-boards.greenhouse.io/life360/jobs/8983956002
+Ashby,surveymonkey,Staff Data Scientist,US,2026-12-11,https://jobs.ashbyhq.com/surveymonkey/e55047f9-8759-49b2-ae71-67642bf4b8a1
+Greenhouse,censys,Senior Staff Frontend Design Engineer,US,2026-12-11,https://job-boards.greenhouse.io/censys/jobs/8983324002
+Greenhouse,zetaglobal,Lead Data Engineer,US,2026-12-11,https://job-boards.greenhouse.io/zetaglobal/jobs/6290645004
+Lever,jobgether,Senior Full-Stack Engineer (Ruby/JS),UK,2026-12-11,https://jobs.lever.co/jobgether/c3207e48-f7ec-434b-8ee2-14f2b9e50909
+Greenhouse,coinbase,"Security Engineer, Infrastructure",US,2026-12-11,https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961
+Greenhouse,helloheart,"Member Marketing Manager, Strategy and AI",US,2026-12-11,https://job-boards.greenhouse.io/helloheart/jobs/8983996002
+Greenhouse,affirm,"Analytics Lead, Full Stack (Merchant Pricing)",US,2026-12-11,https://job-boards.greenhouse.io/affirm/jobs/8223054003
+Ashby,tapcheck,Senior Site Reliability Engineer,US,2026-12-11,https://jobs.ashbyhq.com/tapcheck/fe94bf62-1845-458e-ba19-d8f55f61617b
+Greenhouse,zetaglobal,Senior Full Stack Engineer,US,2026-12-11,https://job-boards.greenhouse.io/zetaglobal/jobs/6290616004
+Greenhouse,tenableinc,Product Manager - Hexa AI,US,2026-12-11,https://job-boards.greenhouse.io/tenableinc/jobs/5509175008
+Greenhouse,censys,"Staff FinOps Engineer, Infrastructure & AI",US,2026-12-11,https://job-boards.greenhouse.io/censys/jobs/8982898002
+Breezy HR,vetsez,Senior Applied AI Product Engineer (Remote Opportunity),US,2026-12-11,https://vetsez.breezy.hr/p/6807dae6674501-senior-applied-ai-product-engineer-remote-opportunity
+SmartRecruiters,Miratech,Site Reliability Engineer,US,2026-12-11,https://jobs.smartrecruiters.com/Miratech1/744000166687917
+Greenhouse,shipbobinc,Software Development Engineer II,US,2026-12-11,https://job-boards.greenhouse.io/shipbobinc/jobs/4744192005
+Greenhouse,zetaglobal,Lead Full Stack Engineer,US,2026-12-11,https://job-boards.greenhouse.io/zetaglobal/jobs/6290587004
+Greenhouse,lattice,Staff AI Product Manager,US,2026-12-11,https://lattice.com/job?gh_jid=8977334002
+Ashby,voleon,"Staff Software Engineer, Data Infrastructure",US,2026-12-11,https://jobs.ashbyhq.com/voleon/7d01eb5a-ca88-4c16-b2a2-4ec0a64b3a98
+Ashby,voleon,"Senior/Staff Software Engineer, Data Engineering",US,2026-12-11,https://jobs.ashbyhq.com/voleon/36c3634b-ffc5-44b7-970b-9c17943d6628
+Ashby,voleon,"Senior Software Engineer, Platform Team",US,2026-12-11,https://jobs.ashbyhq.com/voleon/8078a229-ee34-4b5c-a6b3-10ce5e0cae49
+Ashby,voleon,"Senior Software Engineer, Data Infrastructure",US,2026-12-11,https://jobs.ashbyhq.com/voleon/06b71069-99ef-44d4-a890-b47584f35c0d
+Ashby,voleon,"Staff Software Engineer, Platform Team",US,2026-12-11,https://jobs.ashbyhq.com/voleon/82ce474c-3763-4d72-bd9e-5f5cac00900f
+Greenhouse,zetaglobal,Senior Frontend Engineer,US,2026-12-11,https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004
+Ashby,voleon,"Software Engineer, Data Infrastructure",US,2026-12-11,https://jobs.ashbyhq.com/voleon/7349c67c-ddff-48a3-8731-07c158ae331d
+Greenhouse,zetaglobal,Senior Data Scientist,US,2026-12-11,https://job-boards.greenhouse.io/zetaglobal/jobs/6290551004
+Greenhouse,orioninnovation,Security Architect,US,2026-12-11,https://www.orioninc.com/careers/job/?gh_jid=4735349006
+Ashby,Amplitude,Staff Software Engineer (Developer Experience),US,2026-12-11,https://jobs.ashbyhq.com/amplitude/a3332f8c-ad59-4693-b517-697b5030d521
+Greenhouse,zetaglobal,Senior Data Engineer,US,2026-12-11,https://job-boards.greenhouse.io/zetaglobal/jobs/6290539004
+Greenhouse,twilio,"Manager, Software Engineering",US,2026-12-11,https://job-boards.greenhouse.io/twilio/jobs/8417806
+Greenhouse,planetlabs,Software Engineer,US,2026-12-11,https://job-boards.greenhouse.io/planetlabs/jobs/8431751
+Greenhouse,sixfold,"Product Lead, AI Underwriter (P&C)",US,2026-12-11,https://job-boards.greenhouse.io/sixfold/jobs/5505063008
+Greenhouse,sixfold,"Design Lead, AI Underwriter (P&C)",US,2026-12-11,https://job-boards.greenhouse.io/sixfold/jobs/5509013008
+Recruitee,EWOR GmbH,Applied AI Co-Founder / COO (100 % remote) (m/f/d),US,2026-12-11,https://ewor.com/o/applied-ai-co-founder-coo-100-remote-mfd-28
 Recruitee,EWOR GmbH,AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d),US,2026-12-11,https://ewor.com/o/ai-research-lab-co-founder-head-of-product-100-remote-mfd-44
-SmartRecruiters,Miratech,Site Reliability Engineer,US,2026-12-11,https://jobs.smartrecruiters.com/Miratech1/744000166640120
+Greenhouse,nebius,Senior Software Developer: Inference Infrastructure (Token Factory),UK,2026-12-11,https://careers.nebius.com/?gh_jid=5076691101
+Greenhouse,walkersands,Lead AI Engineer,US,2026-12-11,https://walkersands.com/careers?gh_jid=8476841
+Greenhouse,hypr,Senior Software Engineer - iOS,US,2026-12-11,https://www.hypr.com/open-positions?gh_jid=8982722002
+Greenhouse,dropbox,"FDE & AI Platform Engineering Manager, Corp IT",US,2026-12-11,https://jobs.dropbox.com/listing/8328491?gh_jid=8328491
+Greenhouse,mercury,Senior Data Scientist - Risk ML and AI,US,2026-12-11,https://job-boards.greenhouse.io/mercury/jobs/6289483004
+Greenhouse,reddit,"Staff Machine Learning Engineer, Ads Measurement",US,2026-12-11,https://job-boards.greenhouse.io/reddit/jobs/8476557
 Lever,jobgether,Business Professional - Enterprise AI Agent Testing,US,2026-12-11,https://jobs.lever.co/jobgether/6d6f5d4e-ccf4-471b-a96f-8941af9a4bf4
 Ashby,krakentech,Senior Full Stack Engineer,UK,2026-12-11,https://jobs.ashbyhq.com/krakentech/c45cbe85-4080-4fae-a35b-8113ece4917f
 Breezy HR,marex,Software Engineer | Technology Centre of Excellence,UK,2026-12-11,https://marex.breezy.hr/p/e9513eb7b15601-software-engineer-technology-centre-of-excellence
+Greenhouse,tenableinc,Security Engineer,US,2026-12-11,https://job-boards.greenhouse.io/tenableinc/jobs/5508668008
+Greenhouse,hypr,Senior Software Engineer - AgentPass,US,2026-12-11,https://www.hypr.com/open-positions?gh_jid=8981817002
 Lever,jobgether,Lead Cloud Infrastructure Architect,US,2026-12-11,https://jobs.lever.co/jobgether/18eaf030-43a3-4038-bb58-a37a41b302b1
 Lever,jobgether,"Senior Product Manager, Member Experience AI",US,2026-12-11,https://jobs.lever.co/jobgether/cfbf0b6b-6c9d-486b-8290-87924e6d703a
 Lever,jobgether,VP AI Transformation,US,2026-12-11,https://jobs.lever.co/jobgether/ec2da2f6-c881-4cc9-abd2-d58552db31a2
@@ -11,6 +80,18 @@ Lever,jobgether,Presales Systems Engineer,US,2026-12-11,https://jobs.lever.co/jo
 Lever,jobgether,"Director, GTM Strategy & AI Automation",US,2026-12-11,https://jobs.lever.co/jobgether/f0c32587-7425-4a2a-96e8-f999d716d804
 Lever,jobgether,DevSecOps / Python Engineer,US,2026-12-11,https://jobs.lever.co/jobgether/a06ae630-c974-41d2-ac96-ffed0c15f002
 Greenhouse,builtinintegrationsandbox,"IT Infrastructure Engineer - Job 21 12/11/2026, 4:06:05 AM",US,2026-12-11,https://job-boards.greenhouse.io/builtinintegrationsandbox/jobs/6289314004
+Workday,alteryx,"Sr. Director, Product Management (AI)",US,2026-12-11,https://alteryx.wd108.myworkdayjobs.com/alteryxcareers/job/US---Remote/Director--Product-Management--AI-_R12526
+Workday,bigcommerce,Senior Software Engineer (Scala),US,2026-12-11,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798
+Workday,bigcommerce,Lead AI Software Engineer,US,2026-12-11,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Lead-Software-Engineer_JR102829
+Workday,bigcommerce,Lead Software Engineer-Backend (PHP),US,2026-12-11,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Lead-Software-Engineer_JR102872-1
+Workday,bigcommerce,Senior Software Engineer - Storefront Services Team,US,2026-12-11,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Senior-Software-Engineer---Storefront-Services-Team_JR102799
+Workday,bigcommerce,Lead Infrastructure Engineer,US,2026-12-11,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Lead-Infrastructure-Engineer_JR102847
+Workday,bigcommerce,"Manager, Software Engineering",US,2026-12-11,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Manager--Software-Engineering_JR102884
+Workday,bcbst,Senior AI Workflow Engineer,US,2026-12-11,https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Senior-AI-Workflow-Engineer_R-52284
+Workday,alkami,Sr. Data Engineer,US,2026-12-11,https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sr-Data-Engineer_JR-000718
+Workday,alkami,Platform Engineer,US,2026-12-11,https://alkami.wd12.myworkdayjobs.com/alkami/job/US-Remote/Sr-Platform-Engineer_JR-000811
+Workday,spscommerce,Senior Software Engineer,US,2026-12-11,https://spscommerce.wd108.myworkdayjobs.com/sps/job/United-States-Remote/Senior-Software-Engineer_R-001542-1
+SmartRecruiters,Miratech,Site Reliability Engineer,US,2026-12-11,https://jobs.smartrecruiters.com/Miratech1/744000166640120
 Workday,crowdstrike,Sr. AI Agent Developer (Remote),US,2026-12-11,https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-AI-Agent-Developer--Remote-_R30940
 Workday,abb,Power Systems Engineer,UK,2026-12-11,https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dublin-Dublin-Ireland/Power-Systems-Engineer_JR00038145-1
 Lever,jobgether,Full-Stack Software Engineer - Angular & .NET,UK,2026-12-10,https://jobs.lever.co/jobgether/86af5bfd-f808-4ddc-bd82-df2709cb2a8e
@@ -143,7 +224,6 @@ Ashby,lyrebird-health,Software Engineer - Test (AI and Automation),UK,2026-12-09
 Breezy HR,kastech-canada-inc,Senior Platform Engineer – Intune & Microsoft 365,US,2026-12-09,https://kastech-canada-inc.breezy.hr/p/91cabf83b180-senior-platform-engineer-intune-microsoft-365
 Breezy HR,kastech-canada-inc,Senior Information Security Engineer,US,2026-12-09,https://kastech-canada-inc.breezy.hr/p/24fe3bd4244b-senior-information-security-engineer
 Ashby,bestow,Senior Software Engineer II,US,2026-12-09,https://jobs.ashbyhq.com/bestow/5704c7ca-5191-4c9c-a3f8-a65305304690
-Ashby,tapcheck,Senior Site Reliability Engineer,US,2026-12-09,https://jobs.ashbyhq.com/tapcheck/fe94bf62-1845-458e-ba19-d8f55f61617b
 Breezy HR,adnet-accountnet-inc,Data Engineer,US,2026-12-09,https://adnet-accountnet-inc.breezy.hr/p/ea4b774ab5b6-data-engineer
 Greenhouse,6sense,Staff Software Engineer - Data Platform & Entity Resolution,US,2026-12-09,https://boards.greenhouse.io/6sense/jobs/8444302?gh_jid=8444302
 Ashby,rula,Sr. Software Engineer - Patient Experience,US,2026-12-09,https://jobs.ashbyhq.com/rula/846782b9-3eb9-4350-9dcf-d0363dc2cd67
@@ -233,7 +313,6 @@ Workday,tempus,"Senior Software Engineer (Platform Engineering)-Remote, USA",US,
 Workday,automationanywhere,AI Solutions Sales Specialist,US,2026-12-09,https://automationanywhere.wd5.myworkdayjobs.com/automationanywherejobs/job/USA---Remote/AI-Solutions-Sales-Specialist_JR1572
 Workday,shi,Sr. Solutions Advisor - Microsoft - Azure Cloud & AI Platforms,US,2026-12-09,https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Sr-Solutions-Advisor---Microsoft_JR4152
 Workday,shi,"Sr. Solutions Advisor - Microsoft - Copilot, AI, Automation",US,2026-12-09,https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Sr-Solutions-Advisor---Microsoft_JR4188
-Workday,spscommerce,Senior Software Engineer,US,2026-12-09,https://spscommerce.wd108.myworkdayjobs.com/sps/job/United-States-Remote/Senior-Software-Engineer_R-001542-1
 Workday,workiva,Lead AI Platform Product Manager,US,2026-12-09,https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835
 Workday,zendesk,Senior Platform Architect,UK,2026-12-09,https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-Sales-Product-Specialist_R34104-1
 Workday,hpe,Senior PreSales Systems Engineer - Georgia,US,2026-12-09,https://hpe.wd5.myworkdayjobs.com/acjobsite/job/All-Georgia-United-States-of-America/Senior-PreSales-Systems-Engineer---Georgia_1209965-1
@@ -333,7 +412,6 @@ Lever,jobgether,"Principal Solutions Architect, AI Ecosystem & Alliances",US,202
 SmartRecruiters,Miratech,Genesys Cloud Architect,US,2026-12-08,https://jobs.smartrecruiters.com/Miratech1/744000165939399
 Lever,jobgether,"VP, Octopus as a Service & AI Strategy",US,2026-12-08,https://jobs.lever.co/jobgether/cbd5d11f-a201-4d2e-a23c-b49f33679037
 Workday,acronis,Senior Backend Developer (Python / Go),UK,2026-12-08,https://acronis.wd502.myworkdayjobs.com/acronis_careers/job/Bulgaria/Senior-Backend-Developer--Python---Go-_R-101328
-Workday,bigcommerce,Senior Software Engineer (Scala),US,2026-12-08,https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798
 Workday,aptos,Sr. Machine Learning Engineer,US,2026-12-08,https://aptos.wd108.myworkdayjobs.com/revionics/job/US-TX-Remote/Sr-Software-Developer_JR100138
 Workday,risepoint,Principal Data Scientist,US,2026-12-08,https://risepoint.wd503.myworkdayjobs.com/risepoint/job/US---Remote/Principal-Data-Scientist_JR101289
 Workday,salesforce,Software Engineering SMTS - Data (Remote),US,2026-12-08,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374
