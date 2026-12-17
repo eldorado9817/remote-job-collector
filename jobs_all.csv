@@ -1,8 +1,14 @@
 ﻿platform,company,title,country,published_date_pt,job_url
+Lever,jobgether,"Staff Software Engineer, Cloud, Direct Revenue (AI Native)",US,2026-12-16,https://jobs.lever.co/jobgether/bce7119a-623f-4bb9-9064-b2e29d24e156
+Breezy HR,zero-hash,"Senior Software Engineer, Fiat Payments & Banking Infrastructure",US,2026-12-16,https://zero-hash.breezy.hr/p/00c0277fc9d2-senior-software-engineer-fiat-payments-banking-infrastructure
+Breezy HR,zero-hash,Security Architect,US,2026-12-16,https://zero-hash.breezy.hr/p/7e1e2c161def-security-architect
+Breezy HR,zero-hash,Core Architect & Integration Lead — Applied AI,US & UK,2026-12-16,https://zero-hash.breezy.hr/p/cd390cdcd5ca-core-architect-integration-lead-applied-ai
+Lever,jobgether,DevOps Engineer,UK,2026-12-16,https://jobs.lever.co/jobgether/1227ad0f-adf0-4268-b177-dda96191f958
+Breezy HR,Del Oro Consulting,"Project Manager, AI & Technical Release",US,2026-12-16,https://deloro.breezy.hr/p/5e8383a70663-project-manager-ai-technical-release
+Ashby,jellyfish,Senior Platform Engineer,US,2026-12-16,https://jobs.ashbyhq.com/Jellyfish/de24f6d5-5ba3-4078-ae5e-db0202e412e4
 Ashby,meridianlink,Staff Software Engineer - Core Lending Platform,US,2026-12-16,https://jobs.ashbyhq.com/meridianlink/47991366-348b-475b-968a-09c7b41c154d
 Ashby,traversal,Partner & Technology Alliances Technical Lead,US,2026-12-16,https://jobs.ashbyhq.com/traversal/a910865f-804f-4412-bc06-9e33888ada53
 Ashby,yobi,Software Engineer - Platform (Lead),US,2026-12-16,https://jobs.ashbyhq.com/yobi/bfd40f1e-0280-4ce3-8b93-7a48cefe0efc
-Breezy HR,zero-hash,Core Architect & Integration Lead — Applied AI,US & UK,2026-12-16,https://zero-hash.breezy.hr/p/cd390cdcd5ca-core-architect-integration-lead-applied-ai
 Ashby,replicant,Application Security Engineer,US,2026-12-16,https://jobs.ashbyhq.com/Replicant/4dd8de62-b91c-4901-a383-674fd483c9c9
 Breezy HR,pdmi,Lead Senior Full Stack Engineer PBM/PBA,US,2026-12-16,https://pdmi.breezy.hr/p/2bca398564d0-lead-senior-full-stack-engineer-pbm-pba
 Rippling,American College of Education,Senior Software Engineer,US,2026-12-16,https://ats.rippling.com/ace/jobs/00a7295b-3c2e-49b0-abd4-25ee8bdd5eb6
@@ -15,6 +21,9 @@ SmartRecruiters,Endava,DevOps Engineer,US,2026-12-16,https://jobs.smartrecruiter
 Ashby,rula,"Sr. Staff Engineer - Applied AI, Patient",US,2026-12-16,https://jobs.ashbyhq.com/rula/6a13267b-3f5c-4284-a79f-e87b89f471bc
 SmartRecruiters,Nagarro,Associate Principal Engineer - Senior .NET Full Stack Developer,US,2026-12-16,https://jobs.smartrecruiters.com/Nagarro1/744000167514489
 Ashby,anrok,Software Engineer,US,2026-12-16,https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d
+Greenhouse,coinbase,"Staff Software Engineer, Native Mobile (iOS/Android)",US,2026-12-16,https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303
+Greenhouse,amaehealth,Staff Software Engineer - Applications,US,2026-12-16,https://job-boards.greenhouse.io/amaehealth/jobs/4552409009
+Greenhouse,amaehealth,Staff Applied AI/ML Engineer - Clinical,US,2026-12-16,https://job-boards.greenhouse.io/amaehealth/jobs/4552432009
 Breezy HR,a-hiringgroup,AI-Enabled Bookkeeper | QuickBooks Online,US & UK,2026-12-16,https://a-hiringgroup.breezy.hr/p/4100e788362d-ai-enabled-bookkeeper-quickbooks-online
 Ashby,quora,"Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",US,2026-12-16,https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0
 Greenhouse,thorn,Senior Machine Learning Engineer,US,2026-12-16,https://www.thorn.org/careers/application/?gh_jid=8989754002
@@ -87,19 +96,23 @@ Lever,jobgether,"External Audit Expert, Controls Testing - AI Training",US,2026-
 Greenhouse,bswift,"Product Manager, AI Voice",US,2026-12-16,https://job-boards.greenhouse.io/bswift/jobs/4734257006
 Greenhouse,edb,Senior IT Infrastructure Architect,US,2026-12-16,https://www.enterprisedb.com/careers/job-openings?gh_jid=8234745003
 Lever,jobgether,Cyber Security Engineer,US,2026-12-16,https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324
-Workday,illumina,Software Engineer 2,US,2026-12-16,https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Software-Engineer-2_43757-JOB-1
-Workday,revvity,Senior Full Stack Software Engineer – AI/ML & MaaS (Remote - US),US,2026-12-16,https://revvity.wd103.myworkdayjobs.com/external/job/US-Remote---MA/Senior-Full-Stack-Software-Engineer---AI-ML---MaaS--Remote---US-_JR-042930
-Workday,livenation,"Senior Software Engineer (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/tmexternalsite/job/Remote---United-Kingdom/Senior-Software-Engineer--Remote--United-Kingdom-_JR-93337
+Workday,pluralsight,Software Engineer - Labs,US,2026-12-16,https://pluralsight.wd1.myworkdayjobs.com/careers/job/Remote---USA/Software-Engineer---Labs_R0014505
 Workday,livenation,"Lead Software Engineer - TM1 Reports (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/tmexternalsite/job/Remote---United-Kingdom/Lead-Software-Engineer---TM1-Reports--Remote--United-Kingdom-_JR-92729
 Workday,livenation,"Lead Software Engineer (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/tmexternalsite/job/Remote---United-Kingdom/Lead-Software-Engineer--Remote--United-Kingdom-_JR-92730-3
+Workday,republic,Full Stack Engineer I,US,2026-12-16,https://republic.wd5.myworkdayjobs.com/republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283
+Workday,collectorsuniverse,Staff Software Engineer - PSA CX,US,2026-12-16,https://collectorsuniverse.wd1.myworkdayjobs.com/collectors/job/Santa-Ana-CA/Staff-Software-Engineer---PSA-CX_JR107016
 Workday,livenation,Senior Data Engineer,US,2026-12-16,https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Work-From-Home---California/Senior-Data-Engineer_JR-85726
 Workday,livenation,"Senior Software Engineer (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Remote---United-Kingdom/Senior-Software-Engineer--Remote--United-Kingdom-_JR-93337-1
 Workday,livenation,"Lead Software Engineer - TM1 Reports (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Remote---United-Kingdom/Lead-Software-Engineer---TM1-Reports--Remote--United-Kingdom-_JR-92729-1
 Workday,livenation,"Lead Software Engineer (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Remote---United-Kingdom/Lead-Software-Engineer--Remote--United-Kingdom-_JR-92730-4
+Workday,optiv,"Human-AI Teaming Designer | Remote, USA",US,2026-12-16,https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/Overland-Park-Kansas/Human-AI-Teaming-Designer---Remote--USA_2026-14229
+Workday,bakertilly,"Sr. Associate, Product Management – Applied AI Platforms",US,2026-12-16,https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/USA-TX-Houston-500-Dallas-St/Sr-Associate--Product-Management---Applied-AI-Platforms_JR107338
+Workday,illumina,Software Engineer 2,US,2026-12-16,https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Software-Engineer-2_43757-JOB-1
+Workday,revvity,Senior Full Stack Software Engineer – AI/ML & MaaS (Remote - US),US,2026-12-16,https://revvity.wd103.myworkdayjobs.com/external/job/US-Remote---MA/Senior-Full-Stack-Software-Engineer---AI-ML---MaaS--Remote---US-_JR-042930
+Workday,livenation,"Senior Software Engineer (Remote, United Kingdom)",UK,2026-12-16,https://livenation.wd503.myworkdayjobs.com/tmexternalsite/job/Remote---United-Kingdom/Senior-Software-Engineer--Remote--United-Kingdom-_JR-93337
 Ashby,anrok,Data Engineer,US,2026-12-16,https://jobs.ashbyhq.com/anrok/5228fe46-62f7-4950-aac4-c72a54c849ee
 Ashby,yobi,Software Engineer - Platform (Lead),US,2026-12-16,https://jobs.ashbyhq.com/yobi/7e53769d-0e42-4b0f-8143-cd9cc21cf93b
 Ashby,nerdwallet,Staff Software Engineer (Insurance Agency),US,2026-12-16,https://jobs.ashbyhq.com/nerdwallet/4af517ca-349d-439f-af00-d57e5ebb8556
-Workday,pluralsight,Software Engineer - Labs,US,2026-12-16,https://pluralsight.wd1.myworkdayjobs.com/careers/job/Remote---USA/Software-Engineer---Labs_R0014505
 Ashby,leantechniques,Software Engineer I  - React,US,2026-12-15,https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95
 Ashby,bjakcareer,Product Lead - AI Stockbroking,US,2026-12-15,https://jobs.ashbyhq.com/bjakcareer/c44ad886-0bc7-407a-8e8f-d7d359da269a
 Ashby,bjakcareer,Product Lead - AI Investing,US,2026-12-15,https://jobs.ashbyhq.com/bjakcareer/425e4ad4-76be-4965-b611-504b5569f602
@@ -131,7 +144,6 @@ Ashby,classdojo,"Senior Software Engineer, Product Engineering (Full Stack)",US,
 Ashby,hims-and-hers,"Counsel, Privacy & AI",US,2026-12-15,https://jobs.ashbyhq.com/hims-and-hers/c14858d4-844b-4cff-9456-9efe6da35e46
 Ashby,nylas,Site Reliability Engineer II,US,2026-12-15,https://jobs.ashbyhq.com/nylas/50fb88e9-4bc0-4812-8651-bbfafb043a50
 Rippling,D-Wave Quantum,Senior Application Developer (US) [607],US,2026-12-15,https://ats.rippling.com/d-wave-quantum/jobs/77c219fc-64fb-42eb-b396-4cced6a797f8
-Breezy HR,Del Oro Consulting,"Project Manager, AI & Technical Release",US,2026-12-15,https://deloro.breezy.hr/p/5e8383a70663-project-manager-ai-technical-release
 Ashby,meridianlink,"Manager, Software Engineering",US,2026-12-15,https://jobs.ashbyhq.com/meridianlink/9451a595-1ad4-420b-9238-11b965b3f865
 Ashby,scan-com,Senior DevOps Engineer,US,2026-12-15,https://jobs.ashbyhq.com/scan-com/9baadaad-33bd-4a5d-8cce-3e194d86952d
 Breezy HR,themis-insight,Application Engineer 4 (DevOps),US,2026-12-15,https://themis-insight.breezy.hr/p/aea33b87c619-application-engineer-4-devops
@@ -462,7 +474,6 @@ Greenhouse,twilio,Software Engineer (L3),US,2026-12-10,https://job-boards.greenh
 Greenhouse,twilio,"Senior Manager, Software Engineering, Ola",US,2026-12-10,https://job-boards.greenhouse.io/twilio/jobs/8385595
 Ashby,mangomint,DevOps Engineer,US,2026-12-10,https://jobs.ashbyhq.com/mangomint/fdc2835c-7dd4-4bbe-b39a-b297c2530492
 Recruitee,deephealth,Ultrasound AI Specialist,US,2026-12-10,https://deephealth.recruitee.com/o/ultrasound-ai-specialist
-Breezy HR,zero-hash,Security Architect,US,2026-12-10,https://zero-hash.breezy.hr/p/7e1e2c161def-security-architect
 Greenhouse,dropbox,"Senior Atlassian Cloud Engineer, Confluence & AI Enablement",US,2026-12-10,https://jobs.dropbox.com/listing/8301489?gh_jid=8301489
 Ashby,pearlhealth,"Senior Data Scientist, Clinical Performance",US,2026-12-10,https://jobs.ashbyhq.com/pearlhealth/e0917f31-a891-4c6d-987a-98edabe2b018
 Recruitee,deephealth,Breast AI Specialist-West,US,2026-12-10,https://deephealth.recruitee.com/o/breast-ai-specialist-west
@@ -1312,7 +1323,6 @@ Workday,nvidia,Senior AI Systems and Algorithms Engineer,US,2026-11-30,https://n
 Workday,nvidia,"Senior Systems Engineer, L4 Behavior Planning - Autonomous Vehicles",US,2026-11-30,https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Remote/Senior-Systems-Engineer--L4-Behavior-Planning---Autonomous-Vehicles_JR1998419
 Workday,nvidia,"Senior Software Engineer, Platform Engineering - EDA Infrastructure",US,2026-11-30,https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Remote/Senior-Software-Engineer--Platform-Engineering---EDA-Infrastructure_JR2029683
 Workday,openlane,Software Engineer (AI First),US,2026-11-30,https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Senior-Full-Stack-Developer_R-254352
-Workday,optiv,"Human-AI Teaming Designer | Remote, USA",US,2026-11-30,https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/Overland-Park-Kansas/Human-AI-Teaming-Designer---Remote--USA_2026-14229
 Workday,optiv,"Sr. AI Reliability Engineer | Remote, USA",US,2026-11-30,https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/Overland-Park-Kansas/Sr-AI-Reliability-Engineer---Remote--USA_2026-14232
 Workday,optiv,"Sr. AI Governance Specialist | Remote, USA",US,2026-11-30,https://optiv.wd5.myworkdayjobs.com/optiv_careers/job/Overland-Park-Kansas/Sr-AI-Governance-Specialist---Remote--USA_2026-14233
 Workday,relx,Senior Site Reliability Engineer II,US,2026-11-30,https://relx.wd3.myworkdayjobs.com/relx/job/Boca-Raton-FL/Senior-Site-Reliability-Engineer-II_R120071-1
@@ -1599,7 +1609,6 @@ Greenhouse,newsweek,Frontend Software Engineer,UK,2026-11-24,https://job-boards.
 Ashby,constructor,Software Engineer: Core,UK,2026-11-24,https://jobs.ashbyhq.com/constructor/8f6f9407-bd8a-4966-bf41-cd41321eca52
 Greenhouse,dataiku,Sr Data Platform Engineer,UK,2026-11-24,https://job-boards.greenhouse.io/dataiku/jobs/6270038004
 Greenhouse,Ondo Finance,Data Scientist,US,2026-11-24,https://job-boards.greenhouse.io/ondofinance/jobs/4520365009
-Breezy HR,zero-hash,"Senior Software Engineer, Fiat Payments & Banking Infrastructure",US,2026-11-24,https://zero-hash.breezy.hr/p/00c0277fc9d2-senior-software-engineer-fiat-payments-banking-infrastructure
 Ashby,rerun,"Software Engineer, Infrastructure",US,2026-11-24,https://jobs.ashbyhq.com/rerun/36652f33-61d1-48f6-861c-21c274abc0d2
 SmartRecruiters,EVB,AI Product Tester (Consumer Safety & Security),US,2026-11-24,https://jobs.smartrecruiters.com/EVB/744000163429429
 Greenhouse,abnormalsecurity,"Enterprise Platform Engineer, EMEA",UK,2026-11-24,https://abnormal.ai/careers/jobs/8215310003?gh_jid=8215310003
