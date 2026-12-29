@@ -1,4 +1,8 @@
 ﻿platform,company,title,country,published_date_pt,job_url
+SmartRecruiters,INFICON,Software Engineering Manager,US,2026-12-28,https://jobs.smartrecruiters.com/INFICON2/744000169180689
+Lever,cologix,Data Center AI and Software Development Intern,US,2026-12-28,https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9
+Lever,porter,Senior Software Engineer,US,2026-12-28,https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26
+Lever,simonmed,Senior Security Engineer,US,2026-12-28,https://jobs.lever.co/simonmed/ed132c1d-f38d-450f-8c78-79a1fff6f3f3
 Ashby,clickhouse,Sr. Software Engineer - Console Core API,US & UK,2026-12-28,https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a
 Ashby,brightwheel,Staff Corporate Security Engineer,US,2026-12-28,https://jobs.ashbyhq.com/brightwheel/248c591c-7392-4729-892f-6e6f4dffd741
 Ashby,allwyn-corp,Data Analytics Technical Lead,US,2026-12-28,https://jobs.ashbyhq.com/allwyn-corp/57eda929-2d1a-45d0-b10f-4a92c054f2b3
@@ -8,6 +12,7 @@ Breezy HR,beech-valley-solutions,Customer Success Operations Expert - AI Trainin
 Breezy HR,beech-valley-solutions,Equity Research Expert - AI Training,US,2026-12-28,https://beech-valley-solutions.breezy.hr/p/acac5327726f-equity-research-expert-ai-training
 Breezy HR,beech-valley-solutions,Sales Commissions Expert - AI Training,US,2026-12-28,https://beech-valley-solutions.breezy.hr/p/38b0f9d33b5c-sales-commissions-expert-ai-training
 Breezy HR,compose-ly,UX/UI Designer & AI Prototyping Specialist,US,2026-12-28,https://compose-ly.breezy.hr/p/091a3ca7016a-ux-ui-designer-ai-prototyping-specialist
+Greenhouse,rushstreetinteractive,"Principal Engineer, AI Agents, Harnesses and Applied AI",US,2026-12-28,https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304189004
 SmartRecruiters,Mirantis,Senior AI Infrastructure & Platform Operations Engineer,US,2026-12-28,https://jobs.smartrecruiters.com/Mirantis/744000169150584
 SmartRecruiters,Check Point Software Technologies,"Security Engineer, Telco",US,2026-12-28,https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169148124
 Ashby,gravie,Staff Data Engineer,US,2026-12-28,https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c
@@ -20,7 +25,6 @@ Breezy HR,barn2door-inc,Sr Software Engineer,US,2026-12-28,https://barn2door-inc
 Greenhouse,engine,Principal Security Architect,US,2026-12-28,https://job-boards.greenhouse.io/engine/jobs/8238135003
 Rippling,D-Wave Quantum,Senior DevOps Developer [679],US,2026-12-28,https://ats.rippling.com/d-wave-quantum/jobs/81ecd4d9-9a6d-4309-a993-20583598926e
 Lever,allegiantair,IT Security Architect II,US,2026-12-28,https://jobs.lever.co/allegiantair/46828d61-1f50-438d-9864-4fc73963c777
-SmartRecruiters,INFICON,Software Engineering Manager,US,2026-12-28,https://jobs.smartrecruiters.com/INFICON2/744000169136029
 Greenhouse,madisonreedcolorbar,Senior AI Product Manager,US,2026-12-28,https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8517448?gh_jid=8517448
 Greenhouse,madisonreedcolorbar,"Director, AI Product",US,2026-12-28,https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8517456?gh_jid=8517456
 Greenhouse,nebius,Senior Customer AI Engineer - Token Factory,US,2026-12-28,https://careers.nebius.com/?gh_jid=5082350101
@@ -35,6 +39,7 @@ Workday,allstate,Product Security - Container & Runtime Security Engineer,US,202
 Workday,acronis,Senior Cloud Platform Engineer,US,2026-12-28,https://acronis.wd502.myworkdayjobs.com/acronis_careers/job/Florida-USA---Remote/Senior-Cloud-Platform-Engineer_R-101419
 Workday,salesforce,Staff iOS Developer Experience Engineer - Slack,US,2026-12-28,https://salesforce.wd12.myworkdayjobs.com/slack/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155
 Workday,salesforce,Staff iOS Developer Experience Engineer - Slack,US,2026-12-28,https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1
+SmartRecruiters,INFICON,Software Engineering Manager,US,2026-12-28,https://jobs.smartrecruiters.com/INFICON2/744000169136029
 Ashby,langchain,"Senior Software Engineer,  Database Query Performance (SmithDB)",UK,2026-12-27,https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b
 Ashby,clera,CTO / Technical Lead,US,2026-12-27,https://jobs.ashbyhq.com/Clera/3ee84c60-214c-4aad-bdb5-5e1296552dad
 Ashby,clera,AI Forward Deployed Strategist,US,2026-12-27,https://jobs.ashbyhq.com/Clera/9a9c41aa-e532-4eed-9eff-31c21ff7d862
