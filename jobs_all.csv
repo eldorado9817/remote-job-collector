@@ -1,9 +1,34 @@
 ﻿platform,company,title,country,published_date_pt,job_url
+Ashby,astra,Senior Platform Engineer,US,2026-12-29,https://jobs.ashbyhq.com/astra/85016540-bb4c-4d6f-8040-766a509ec6d5
+Ashby,payscale,Software Engineer II,US,2026-12-29,https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0
+Ashby,astra,Backend Engineer,US,2026-12-29,https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56
+SmartRecruiters,Mirantis,VP of Presales Solutions Architecture - AI Infrastructure,US,2026-12-29,https://jobs.smartrecruiters.com/Mirantis/744000169286647
+SmartRecruiters,INDEGENE LIMITED,Medical Information & AI Compliance Subject Matter Expert,US,2026-12-29,https://jobs.smartrecruiters.com/INDEGENELIMITED/6000000001675353
+SmartRecruiters,Travoom,Principal Backend Architect – Rust & Distributed Systems,US,2026-12-29,https://jobs.smartrecruiters.com/Travoom/744000169284329
+Ashby,cogent-security,Lead Offensive Security Engineer (Specular),US,2026-12-29,https://jobs.ashbyhq.com/cogent-security/f82de854-36e8-44f0-8d26-bc4abf9b2be5
+Breezy HR,clever-real-estate,Staff Full Stack Software Engineer,US,2026-12-29,https://clever-real-estate.breezy.hr/p/b03c4c5ce1ad-staff-full-stack-software-engineer
+Ashby,ncontracts,Cloud Engineer,US,2026-12-29,https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8
+Ashby,horizon3ai,"Senior Backend Engineer, Growth",US,2026-12-29,https://jobs.ashbyhq.com/horizon3ai/365934de-404e-4ed1-9cff-5a7569491ddc
+Ashby,horizon3ai,"Staff Backend Engineer, Growth",US,2026-12-29,https://jobs.ashbyhq.com/horizon3ai/a169e09f-57f7-4200-86cc-94d98e0fbd4f
+Ashby,teamworks,Senior Software Engineer (Applied AI),US,2026-12-29,https://jobs.ashbyhq.com/teamworks/165b6ecf-c32e-4fdd-9adc-e70f133af3bf
+Ashby,simspace-corporation,Senior Site Reliability Engineer - Public Cloud,US,2026-12-29,https://jobs.ashbyhq.com/simspace-corporation/20af2627-bd11-4779-8862-06cd0a2fd2fd
+Ashby,simspace-corporation,Staff Site Reliability Engineer - Public Cloud,US,2026-12-29,https://jobs.ashbyhq.com/simspace-corporation/89f41bd4-4fd6-4757-ace4-79b21e2d19dd
+Ashby,simspace-corporation,Senior Software Engineer (UI),US,2026-12-29,https://jobs.ashbyhq.com/simspace-corporation/a2207a59-0130-4f86-b745-fc55efb790fc
 SmartRecruiters,PhillyTech.Co,Senior Platform / Applied AI Engineer | $90 to $105 per hour | Remote C2H | Build the Most Powerful AI Coach for an Inc. 500 Coaching Company,US,2026-12-29,https://jobs.smartrecruiters.com/PhillyTechCo/744000169273739
 Ashby,vultr,"Senior Principal Software Engineer, Network Intelligence",US,2026-12-29,https://jobs.ashbyhq.com/Vultr/9b15ce70-e289-4aca-b4bf-1bff33858b4f
 Breezy HR,ssg-texas,AI Implementation Lead,US,2026-12-29,https://ssg-texas.breezy.hr/p/cb4bc97d1ed6-ai-implementation-lead
 Breezy HR,ssg-corp,AI Implementation Lead,US,2026-12-29,https://ssg-corp.breezy.hr/p/cb4bc97d1ed6-ai-implementation-lead
 SmartRecruiters,CONFISA INTERNATIONAL GROUP,Transactional Attorney - REMOTE - Technology Contracts & Legal AI,US,2026-12-29,https://jobs.smartrecruiters.com/CONFISAINTERNATIONALGROUP/744000169268409
+Ashby,prefect,"Security Engineer, Incident Response & Detection",US,2026-12-29,https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f
+Greenhouse,spacexglobal,"AI Tutor, Immigration Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999068002
+Greenhouse,spacexglobal,"AI Tutor, Health Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999030002
+Greenhouse,spacexglobal,"AI Tutor, Family Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8998996002
+Greenhouse,spacexglobal,"AI Tutor, Entertainment Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999168002
+Greenhouse,spacexglobal,"AI Tutor, Employment and Labor Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999043002
+Greenhouse,spacexglobal,"AI Tutor, Criminal Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999013002
+Greenhouse,spacexglobal,"AI Tutor, Civil Rights Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999108002
+Greenhouse,spacexglobal,"AI Tutor, Antitrust and Consumer Protection Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999145002
+Greenhouse,spacexglobal,"AI Tutor, Environmental Law - Temporary",US,2026-12-29,https://job-boards.greenhouse.io/spacexglobal/jobs/8999189002
 Lever,aledade,Senior Software Engineer I- Backend/Data,US,2026-12-29,https://jobs.lever.co/aledade/2a8a3700-184d-4abb-bbc7-2c1bbcd7e603
 SmartRecruiters,Miratech,Senior Full-Stack Java Engineer (CX domain),US,2026-12-29,https://jobs.smartrecruiters.com/Miratech1/744000169261335
 SmartRecruiters,Miratech,Senior Full-Stack Java Engineer (CX domain),US,2026-12-29,https://jobs.smartrecruiters.com/Miratech1/744000169261719
@@ -17,11 +42,14 @@ Breezy HR,"SimX, Inc",Web Engineer,US,2026-12-29,https://simx-inc.breezy.hr/p/2f
 Rippling,Modern Campus,Senior DevOps Engineer,US,2026-12-29,https://ats.rippling.com/moderncampus/jobs/dfd9cc78-817e-4762-8f5e-1a2671fd622a
 Ashby,kin,"Software Engineer, AI Engineering",US,2026-12-29,https://jobs.ashbyhq.com/kin/a9d64a00-76b3-446a-a23f-a745d55b306b
 Ashby,kin,"Senior Software Engineer, AI Engineering",US,2026-12-29,https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f
+Greenhouse,robinhood,"Senior Security Engineer, Insider Trust",US,2026-12-29,https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264
 SmartRecruiters,Check Point Software Technologies,"Security Engineer, Telco",US,2026-12-29,https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169253409
 SmartRecruiters,Check Point Software Technologies,"Security Engineer, Telco",US,2026-12-29,https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169253230
 SmartRecruiters,Check Point Software Technologies,"Security Engineer, Telco",US,2026-12-29,https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169252810
 SmartRecruiters,Check Point Software Technologies,"Security Engineer, Telco",US,2026-12-29,https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169252739
+Greenhouse,welbehealth,"Principal, AI and Data Enablement",US,2026-12-29,https://job-boards.greenhouse.io/welbehealth/jobs/8999370002
 Ashby,clasp-group,Senior Data Engineer,US,2026-12-29,https://jobs.ashbyhq.com/clasp-group/6b17e24f-e898-421a-977f-c41791845df6
+Greenhouse,pointc,Senior Cloud Infrastructure Engineer (Azure & AWS),US,2026-12-29,https://job-boards.greenhouse.io/pointc/jobs/5513138008
 Breezy HR,Magpie Health Analytics,Full Stack Developer,US,2026-12-29,https://magpie-health-analytics.breezy.hr/p/53562fb9564e-full-stack-developer
 Breezy HR,Magpie Health Analytics,Full Stack Developer (Java/Python/JS),US,2026-12-29,https://magpie-health-analytics.breezy.hr/p/38ac4cc9657d-full-stack-developer-java-python-js
 Greenhouse,telnyx54,Network Platform Engineer (Remote),US,2026-12-29,https://job-boards.greenhouse.io/telnyx54/jobs/8244967003
@@ -39,6 +67,7 @@ Lever,jobgether,IT Security Architect,US,2026-12-29,https://jobs.lever.co/jobget
 Lever,jobgether,AI FullStack Engineer- .NET,US,2026-12-29,https://jobs.lever.co/jobgether/ae9fe257-7781-44a5-baf0-b7ee6b3688ea
 Lever,jobgether,Senior Full Stack Java Engineer,US,2026-12-29,https://jobs.lever.co/jobgether/fed60d29-996c-4b3a-838d-5cd51bea8834
 Greenhouse,armada,"Director, Product Management, AI Factory",US,2026-12-29,https://job-boards.greenhouse.io/armada/jobs/5518624008
+Workday,bonterra,Software Engineer,US,2026-12-29,https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Software-Engineer_R2026-0514
 SmartRecruiters,INFICON,Software Engineering Manager,US,2026-12-28,https://jobs.smartrecruiters.com/INFICON2/744000169180689
 Lever,cologix,Data Center AI and Software Development Intern,US,2026-12-28,https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9
 Lever,porter,Senior Software Engineer,US,2026-12-28,https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26
@@ -389,7 +418,6 @@ Ashby,posthog,Data Scientist (Sales),US,2026-12-21,https://jobs.ashbyhq.com/Post
 Lever,agiloft,Staff DevOps Engineer,US,2026-12-21,https://jobs.lever.co/agiloft/5111134a-7b66-40ab-a467-b252b9bf786f
 Ashby,clera,Founding AI/ML Engineer,US,2026-12-21,https://jobs.ashbyhq.com/Clera/7e64d5cf-d4c5-4aa7-8c0f-1a145f7abf2f
 Greenhouse,airbnb,"Senior Backend Engineer, GraphQL",US,2026-12-21,https://careers.airbnb.com/positions/8502470?gh_jid=8502470
-Breezy HR,clever-real-estate,Staff Full Stack Software Engineer,US,2026-12-21,https://clever-real-estate.breezy.hr/p/b03c4c5ce1ad-staff-full-stack-software-engineer
 Greenhouse,later,"Principal Product Manager, AI & Brand Experience",US,2026-12-21,https://job-boards.greenhouse.io/later/jobs/8991392002
 Ashby,escape,Enterprise Account Executive | AI AppSec,US,2026-12-21,https://jobs.ashbyhq.com/Escape/f744fbb9-411b-432c-b1f4-7250ab302caf
 Lever,cyderes,Engineering Manager: DevOps,US,2026-12-21,https://jobs.lever.co/cyderes/2a1fc4b5-150a-4dc8-abf5-7f67e9b6ff98
